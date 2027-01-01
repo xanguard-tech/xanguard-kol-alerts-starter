@@ -16,5 +16,7 @@
     "Measure real end-to-end tweet delivery speed independently using X Snowflake IDs: (int(tweet_id) >> 22) + 1288834974657.",
     "Use ocr_mode 'followup' to receive immediate text CA alerts while screenshot OCR arrives asynchronously in twitter.post.update.",
     "Configure TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID or DISCORD_WEBHOOK_URL in .env to forward formatted KOL alerts."
-  ]
+  ],
+  "url": "https://context7.com/xanguard-tech/xanguard-kol-alerts-starter",
+  "public_key": "pk_NOkLWmN8w10IX3cJmxawn"
 }
